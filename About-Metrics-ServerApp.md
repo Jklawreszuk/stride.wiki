@@ -4,4 +4,4 @@
 
 ## Undocumented entities
 
-- **MetricCache** - This table should store result of SQL long processed queries in JSON. The server at certain intervals should also run special jobs that write the SQL result to a table, like `get-countries-job`. A big advantage is that the results are instantaneous, but this comes at the expense of data actuality. However, this table doesn't exists resulting that almost half of endpoints does not work.
+- **MetricCache** - This table should store result of SQL long processed queries in JSON. The server at certain intervals should also run special jobs that write the SQL result to a table, like `get-countries-job`. The big advantage is that the results are instant, but this comes at the expense of data validity.. However, this table doesn't exists resulting that almost half of endpoints does not work.
