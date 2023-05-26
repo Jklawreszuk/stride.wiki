@@ -15,7 +15,7 @@ Here an important note: `msbuild` command builds the project with the **.NET Fra
 ## List of targets in the `Stride.build` file:
 
 - Restore - restores all Stride3d projects.
-- Build - builds the project. The result of the build are nuget packages in the main folder of the project -> `packages/bin`.
+- Build - restores and build the project. The result of the build are nuget packages in the main folder of the project -> `packages/bin`.
 - Help - displays help (not implemented). This is the default target of the Stride.build file. However, we can call it with the /t flag :
 ```cmd
 msbuild /t:Help stride.build
