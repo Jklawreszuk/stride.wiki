@@ -43,7 +43,11 @@ msbuild /t:PrerequisitesInstaller /p:StrideSign=false stride.build
 - FullBuild - launches the target `Build`, `Package` and `VSIXPlugin`.
 - FullBuild - runs the target `Build`, `Package` and `VSIXPlugin`
 
+**package release example**:
 
+```cmd
+MSBuild.exe Stride.build -t:Package @resource_file.rsp /m /nr:false /p:StridePlatforms="Windows;Android;iOS;Linux;macOS" /p:StrideGraphicsApiDependentBuildAll=true /p:StrideEditorTargetFrameworks="net472;net5.0-windows" /p:StrideSign="true" /p:StrideSignUser="emailhere" /p:StrideSignSecret="**"
+```
 
 ## Compilation engine in .NET
 
