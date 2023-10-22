@@ -10,7 +10,7 @@ msbuild /t:Restore Stride.sln
     <CallTarget Targets="RestoreInternal" />
   </Target>
 ```
-Here an important note: `msbuild` command builds the project with the **.NET Framework** version.
+Here an important note: `msbuild` command is **.NET Framework** build version.
 
 ## List of targets in the `Stride.build` file:
 
@@ -58,7 +58,4 @@ dotnet msbuild /t:Build /p:VCTargetsPath="{path_to_prop}" stride.build
 ```
 
 This command will try to build the project in the latest net version. 
-Unfortunately, it will fail due to lack of 100% compatibility with NetFramework msbuild.
-
-Projects that still use net framework: 
-- Todo
+Unfortunately, it will fail due to Stride.sln includes C++ CLI/CLR projects which are working only on NET Framework msbuild version.
