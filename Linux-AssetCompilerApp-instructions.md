@@ -1,0 +1,23 @@
+Requirements:
+- clang
+- (https://doc.stride3d.net/4.0/en/Manual/platforms/linux/setup-and-requirements.html)
+- ffmpeg installed
+
+0. Clone my repostiory and checkout to `linux-runtime` branch
+> NOTE: My branch is dedicated for linux developers - currently is not compatible with windows or might work incorrectly
+
+1. Add new nuget package source (local computer):
+
+`dotnet nuget source add path-to-stride-source-code/bin/packages -n stride-local`
+
+2. Build packages:
+
+Simply build the Stride.Engine (stride/sources/engine/Stride.Engine) and Stride.Core.Assets.CompilerApp (stride/sources/assets/Stride.Core.Assets.CompilerApp) packages.
+
+`dotnet build -p:StridePlatforms=Linux -p:StrideGraphicsApis=OpenGL`
+
+This should build all the necessary packages that should be used when runing or building the game.
+
+Done!
+
+In case it doesnt work you can directly run CompilerApp using vscode (just create launch.json and tasks.json and add the above properties) or PM me!
