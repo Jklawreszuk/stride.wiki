@@ -20,6 +20,8 @@ This should build all the necessary packages that should be used when runing or 
 
 3. Add packages you want to use (development versions are marked with the version 4.2.0.1)
 
+`<PackageReference Include="Stride.UI" Version="4.2.0.1" />`
+
 Done!
 
 In case it doesnt work you can directly run CompilerApp using vscode (just create launch.json and tasks.json and add the above properties) or PM me!
