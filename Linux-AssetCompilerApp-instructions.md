@@ -15,7 +15,7 @@ git lfs pull
 
 1. Add new nuget package source (local computer):
 
-`dotnet nuget source add path-to-stride-source-code/bin/packages -n stride-local`
+`dotnet nuget add source path-to-stride-source-code/bin/packages -n stride-local`
 
 2. Build packages:
 
