@@ -6,6 +6,8 @@ Requirements:
 0. Clone my repostiory and checkout to `linux-runtime` branch
 > NOTE: My branch is dedicated for linux developers - currently is not compatible with windows or might work incorrectly
 
+`git lfs fetch`
+
 1. Add new nuget package source (local computer):
 
 `dotnet nuget source add path-to-stride-source-code/bin/packages -n stride-local`
