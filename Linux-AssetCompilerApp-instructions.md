@@ -32,3 +32,5 @@ This should build all the necessary packages that should be used when runing or 
 Done!
 
 In case it doesnt work you can directly run CompilerApp using vscode (just create launch.json and tasks.json and add the above properties) or PM me!
+
+> Note : Some samples are using Microsoft fonts, so make sure to install them on your distro (example: https://wiki.archlinux.org/title/Microsoft_fonts)
