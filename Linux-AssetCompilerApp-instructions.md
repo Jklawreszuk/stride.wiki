@@ -1,5 +1,6 @@
 Requirements:
 - clang
+- lld
 - (https://doc.stride3d.net/4.0/en/Manual/platforms/linux/setup-and-requirements.html)
 - ffmpeg installed
 
