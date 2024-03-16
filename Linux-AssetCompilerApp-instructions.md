@@ -1,6 +1,8 @@
 Requirements:
 - clang
 - lld
+- libassimp-dev
+- libc6 -> libld.so
 - (https://doc.stride3d.net/4.0/en/Manual/platforms/linux/setup-and-requirements.html)
 - ffmpeg installed
 
