@@ -23,7 +23,7 @@ git lfs pull
 
 Simply build the Stride.Core.AssemblyProcessor (stride/sources/core/Stride.Core.AssemblyProcessor) then the Stride.Engine (stride/sources/engine/Stride.Engine) and Stride.Core.Assets.CompilerApp (stride/sources/assets/Stride.Core.Assets.CompilerApp) packages.
 
-`dotnet build -p:StridePlatforms=Linux -p:StrideGraphicsApis=OpenGL`
+`dotnet build -p:StridePlatforms=Linux -p:StrideGraphicsApis=Vulkan`
 
 This should build all the necessary packages that should be used when runing or building the game.
 
