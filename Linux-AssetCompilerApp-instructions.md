@@ -17,13 +17,17 @@ git lfs pull
 
 1. Add new nuget package source (local computer):
 
-`dotnet nuget add source path-to-stride-source-code/bin/packages -n stride-local`
+```
+dotnet nuget add source path-to-stride-source-code/bin/packages -n stride-local
+```
 
 2. Build packages:
 
 Go to build folder and type following command: 
 
-`dotnet build Stride.build /t:BuildLinux`
+```
+dotnet build Stride.build /t:BuildLinux
+```
 
 This should build all the necessary packages that should be used when runing or building the game.
 
