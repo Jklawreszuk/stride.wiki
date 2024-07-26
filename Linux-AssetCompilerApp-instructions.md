@@ -7,8 +7,7 @@ Requirements:
 - (https://doc.stride3d.net/4.0/en/Manual/platforms/linux/setup-and-requirements.html)
 - ffmpeg installed
 
-0. Clone my repostiory and checkout to `linux-runtime` branch
-> NOTE: My branch is dedicated for linux developers - currently is not compatible with windows or might work incorrectly
+0. Clone master branch
 
 then : 
 ```
