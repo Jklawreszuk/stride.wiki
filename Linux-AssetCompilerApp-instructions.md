@@ -22,9 +22,9 @@ git lfs pull
 
 2. Build packages:
 
-Simply build the Stride.Core.AssemblyProcessor (stride/sources/core/Stride.Core.AssemblyProcessor) then the Stride.Engine (stride/sources/engine/Stride.Engine) and Stride.Core.Assets.CompilerApp (stride/sources/assets/Stride.Core.Assets.CompilerApp) packages.
+Go to build folder and type following command: 
 
-`dotnet build -p:StridePlatforms=Linux -p:StrideGraphicsApis=Vulkan`
+`dotnet build Stride.build /t:BuildLinux`
 
 This should build all the necessary packages that should be used when runing or building the game.
 
@@ -35,5 +35,3 @@ This should build all the necessary packages that should be used when runing or 
 Done!
 
 In case it doesnt work you can directly run CompilerApp using vscode (just create launch.json and tasks.json and add the above properties) or PM me!
-
-> Note : Some samples are using Microsoft fonts, so make sure to install them on your distro (example: https://wiki.archlinux.org/title/Microsoft_fonts)
