@@ -26,7 +26,7 @@ dotnet nuget add source path-to-stride-source-code/bin/packages -n stride-local
 Go to build folder and type following command: 
 
 ```
-dotnet build Stride.sln /p:StridePlatforms=Linux /p:EnableWindowsTargeting=true /p:StrideSkipUnitTests=true
+dotnet build Stride.sln /p:StridePlatforms=Linux /p:StrideGraphicsApis=OpenGL /p:EnableWindowsTargeting=true /p:StrideSkipUnitTests=true
 ```
 
 This should build all the necessary packages that should be used when runing or building the game.
