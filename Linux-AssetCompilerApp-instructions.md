@@ -35,7 +35,7 @@ This should build all the necessary packages that should be used when runing or 
 
 `<PackageReference Include="Stride.UI" Version="4.2.0.1" />`
 
-and StridePlatform property set to Linux
+4. Also add StridePlatform property set to Linux
 
 `<StridePlatform>Linux</StridePlatform>`
 
