@@ -48,4 +48,6 @@ If you want to set Graphics Api directly set also following property:
  
 Done!
 
+> Extra info: If you want to modify engine by yourself clear nuget packages by typing `dotnet nuget locals all --clear` and build again by doing step 2 :)
+
 In case it doesnt work you can directly run CompilerApp using vscode (just create launch.json and tasks.json and add the above properties) or PM me!
