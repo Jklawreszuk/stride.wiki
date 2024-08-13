@@ -9,7 +9,7 @@ Requirements:
 
 0. Clone master branch
 
-then : 
+then download git lfs assets: 
 ```
 git lfs install
 git lfs pull
