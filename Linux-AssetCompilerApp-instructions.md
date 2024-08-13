@@ -9,6 +9,7 @@ Requirements:
 
 0. Clone master branch and download git lfs assets: 
 ```
+git clone https://github.com/Jklawreszuk/stride.git
 git lfs install
 git lfs pull
 ```
