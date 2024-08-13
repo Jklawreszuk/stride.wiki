@@ -7,9 +7,7 @@ Requirements:
 - (https://doc.stride3d.net/4.0/en/Manual/platforms/linux/setup-and-requirements.html)
 - ffmpeg installed
 
-0. Clone master branch
-
-then download git lfs assets: 
+0. Clone master branch and download git lfs assets: 
 ```
 git lfs install
 git lfs pull
