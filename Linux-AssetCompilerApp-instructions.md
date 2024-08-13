@@ -33,8 +33,19 @@ This should build all the necessary packages that should be used when runing or 
 
 3. Add packages you want to use (development versions are marked with the version 4.2.0.1)
 
+
 `<PackageReference Include="Stride.UI" Version="4.2.0.1" />`
 
+and StridePlatform property set to Linux
+
+`<StridePlatform>Linux</StridePlatform>`
+
+**This property is important because it sets graphics api to `OpenGL` instead of `DirectX`**
+
+If you want to set Graphics Api directly set also following property:
+
+`<StrideGraphicsApi>Vulkan</StrideGraphicsApi>` or `<StrideGraphicsApi>OpenGL</StrideGraphicsApi>`
+ 
 Done!
 
 In case it doesnt work you can directly run CompilerApp using vscode (just create launch.json and tasks.json and add the above properties) or PM me!
