@@ -4,7 +4,7 @@ Requirements:
 - fedora: vulkan-validation-layers (for vulkan debugging)
 - libassimp-dev / assimp-devel
 - libc6 -> libld.so
-- (https://doc.stride3d.net/4.0/en/Manual/platforms/linux/setup-and-requirements.html)
+- (https://doc.stride3d.net/4.2/en/Manual/platforms/linux/setup-and-requirements.html)
 - ffmpeg installed
 
 0. Clone master branch and download git lfs assets: 
