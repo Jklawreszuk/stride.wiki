@@ -1,3 +1,5 @@
+> Note : The instructions were tested on Arch linux and Fedora. Debian based distributions seem to be missing a dependency that I could not find
+
 Requirements:
 - clang
 - lld
