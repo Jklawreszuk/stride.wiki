@@ -1,4 +1,4 @@
-> Note : The instructions were tested on Arch linux and Fedora. Debian based distributions seem to be missing a dependency that I could not find
+> Note : The instructions were tested on Arch Linux and Fedora. Debian based distributions seem to be missing a dependency that I could not find
 
 Requirements:
 - clang
@@ -6,9 +6,9 @@ Requirements:
 - fedora: vulkan-validation-layers (for vulkan debugging)
 - libassimp-dev / assimp-devel
 - libc6 -> libld.so
-- (https://doc.stride3d.net/4.2/en/Manual/platforms/linux/setup-and-requirements.html)
+- Runtime - Please read requirements from Docs Page : https://doc.stride3d.net/4.2/en/Manual/platforms/linux/setup-and-requirements.html
 - ffmpeg installed
-- freeimage
+
 
 **0. Clone master branch and download git lfs assets:** 
 ```
