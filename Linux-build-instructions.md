@@ -42,7 +42,7 @@ This should build all the necessary packages that should be used when runing or 
 
 `<StridePlatform>Linux</StridePlatform>`
 
-If you don't add property 'StridePlatform'Sstride will set it for you.
+If you don't add property 'StridePlatform' stride engine will set it for you.
 Default Graphics API for Linux is OpenGL
 If you want to set Graphics API directly set also following property:
 
