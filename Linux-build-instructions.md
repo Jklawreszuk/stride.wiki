@@ -28,7 +28,7 @@ dotnet nuget add source path-to-stride-source-code/bin/packages -n stride-local
 Go to build folder and type following command: 
 
 ```
-dotnet build Stride.sln /p:StridePlatforms=Linux /p:StrideGraphicsApis=OpenGL /p:EnableWindowsTargeting=true /p:StrideSkipUnitTests=true
+dotnet build Stride.sln /p:EnableWindowsTargeting=true /p:StrideSkipUnitTests=true
 ```
 
 This should build all the necessary packages that should be used when runing or building the game.
@@ -38,13 +38,13 @@ This should build all the necessary packages that should be used when runing or 
 
 `<PackageReference Include="Stride.UI" Version="4.2.0.1" />`
 
-**4. Also add StridePlatform property set to Linux**
+**4. (Optional) Add StridePlatform property set to Linux**
 
 `<StridePlatform>Linux</StridePlatform>`
 
-**This property is important because it sets graphics api to `OpenGL` instead of `DirectX`**
-
-If you want to set Graphics Api directly set also following property:
+If you don't add property 'StridePlatform'Sstride will set it for you.
+Default Graphics API for Linux is OpenGL
+If you want to set Graphics API directly set also following property:
 
 `<StrideGraphicsApi>Vulkan</StrideGraphicsApi>` or `<StrideGraphicsApi>OpenGL</StrideGraphicsApi>`
  
@@ -52,4 +52,4 @@ Done!
 
 > Extra info: If you want to modify engine by yourself clear nuget packages by typing `dotnet nuget locals all --clear` and build again by doing step 2 :)
 
-In case it doesn't work, you can directly run CompilerApp using vscode (just create launch.json and tasks.json and add the above properties) or PM me!
+In case it doesn't work, you can directly run CompilerApp using VSCode (just create launch.json and tasks.json and add the above properties) or PM me!
