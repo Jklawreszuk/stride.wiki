@@ -42,7 +42,8 @@ This should build all the necessary packages that should be used when runing or 
 
 `<StridePlatform>Linux</StridePlatform>`
 
-Default Graphics API for Linux is OpenGL
+Default Graphics API for Linux is OpenGL.
+
 If you want to set Graphics API directly set also following property:
 
 `<StrideGraphicsApi>Vulkan</StrideGraphicsApi>` or `<StrideGraphicsApi>OpenGL</StrideGraphicsApi>`
