@@ -52,9 +52,9 @@ MSBuild.exe Stride.build -t:Package @resource_file.rsp /m /nr:false /p:StridePla
 ## Compilation engine in .NET
 
 ```pwsh
-dotnet msbuild /t:Build Stride.sln
+dotnet build Stride.sln
 # or if Microsoft.Cpp.Default.props is not found
-dotnet msbuild /t:Build /p:VCTargetsPath="{path_to_prop}" stride.build
+dotnet build /p:VCTargetsPath="{path_to_prop}" stride.build
 ```
 
 This command will try to build the project in the latest net version. 
