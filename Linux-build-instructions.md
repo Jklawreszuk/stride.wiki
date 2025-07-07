@@ -36,7 +36,7 @@ This should build all the necessary packages that should be used when runing or 
 **3. Add packages you want to use (development versions are marked with the version 4.2.0.1)**
 
 
-`<PackageReference Include="Stride.UI" Version="4.2.0.1" />`
+`<PackageReference Include="Stride.UI" Version="4.2.1.1" />`
 
 **4. Add StridePlatform property set to Linux**
 
